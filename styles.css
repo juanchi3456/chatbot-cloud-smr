@@ -1,0 +1,94 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.main-container {
+    background-color: white;
+    width: 400px;
+    height: 600px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+#chat-container {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto; /* Permite hacer scroll */
+    background-color: #e5ddd5;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.message {
+    max-width: 80%;
+    padding: 10px 15px;
+    border-radius: 10px;
+    line-height: 1.4;
+    font-size: 14px;
+}
+
+.bot-message {
+    background-color: white;
+    align-self: flex-start; /* Izquierda */
+    border-bottom-left-radius: 0;
+}
+
+.user-message {
+    background-color: #dcf8c6; /* Verde claro */
+    align-self: flex-end; /* Derecha */
+    border-bottom-right-radius: 0;
+}
+
+.input-area {
+    padding: 15px;
+    background-color: #f0f0f0;
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    outline: none;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsivo para móvil */
+@media (max-width: 450px) {
+    .main-container {
+        width: 100%;
+        height: 100vh;
+        border-radius: 0;
+    }
+}
